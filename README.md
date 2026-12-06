@@ -15,6 +15,10 @@ Kumpulan skill produksi video affiliate (TikTok / Shopee Video / Shorts) untuk k
 | `flow-kontinuitas-gerak` | Menyambung gerak antar klip (pose akhir = pose awal). |
 | `flow-suara-konsisten` | Strategi menjaga suara karakter konsisten antar klip. |
 | `flow-broll-produk` | Paket shot B-roll produk. |
+| `hook-naskah-video` | Hook & naskah video pendek: uji senyap 3 detik, kerangka STOP–STAKES–RUN–LAND, gaya hook, loop terbuka. |
+| `motion-graphic-2d` | Motion graphic 2D digambar kode & render lokal: directing, level intensitas editing, prinsip gerak, QA lembar kontak. |
+| `edit-footage-asli` | Edit rekaman talking-head asli: rencana potong beralasan, buang jeda/filler/retake, punch-in, audio -14 LUFS, caption. |
+| `thumbnail-cover` | Thumbnail YouTube & cover TikTok/Shopee: wajah 30–50%, teks 3–5 kata, dua warna dominan, uji ukuran kecil, varian A/B. |
 
 ## Aturan yang berlaku di semua skill
 
